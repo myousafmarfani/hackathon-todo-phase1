@@ -6,7 +6,9 @@
       "Bash(if [ -d \"specs/1-todo-app/checklists\" ])",
       "Bash(then find specs/1-todo-app/checklists -type f -name \"*.md\")",
       "Bash(else echo \"No checklists directory found\")",
-      "Bash(fi)"
+      "Bash(fi)",
+      "Bash(gh --version:*)",
+      "Bash(dir:*)"
     ]
   }
 }
